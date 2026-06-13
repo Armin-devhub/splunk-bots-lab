@@ -1,0 +1,14 @@
+# Large binaries / datasets — never commit these (multi-GB, and redistributable from Splunk)
+_downloads/
+*.msi
+*.tgz
+*.tar.gz
+
+# Splunk install / data (if ever copied locally)
+splunk/
+etc/apps/botsv1*/
+
+# OS / editor cruft
+Thumbs.db
+desktop.ini
+.DS_Store
